@@ -1,0 +1,33 @@
+GET http://localhost:8081/users
+###
+DELETE http://localhost:8081/users/
+###
+POST http://localhost:8081/users
+Content-Type: application/json
+
+{ "nom": "omar",
+ "prenom": "louati",
+ "email": "omar.user@example.com", 
+ "password": "pass12345" 
+}
+ 
+
+###
+PUT http://localhost:8081/users/1
+Content-Type: application/json
+
+{ "nom": "laaribi"
+, "prenom": "ala",
+ "email": "ala.laaribi@exemple.Com", 
+ "password": "newpass1234"
+}
+###
+POST http://localhost:8081/comptes/user/5
+Content-Type: application/json
+
+{
+  "numero": "CPT5001",
+  "typeCompte": "EPARGNE",
+  "solde": 8000.0,
+  "dateCreation": "2025-11-02"
+}
